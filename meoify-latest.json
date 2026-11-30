@@ -1,17 +1,11 @@
 {
-  "version": "3.7.1",
-  "release_url": "https://github.com/popeye0013/Meoify/releases/tag/v3.7.1",
-  "apk_url": "https://github.com/popeye0013/Meoify/releases/download/v3.7.1/Meoify-3.7.1.apk",
-  "published": "2026-11-24",
-  "sha256": "61490283917bd39968a1bbebbcc411ebfb28afb7c0dc7a4544b0b764693df000",
-  "changelog": [
-    "Offline downloads with a pause/resume queue, bulk album and playlist saves, tracked playlists, retained artwork and local-file playback.",
-    "Now Playing Quick Actions replace Queue with Add to playlist.",
-    "Add to playlist is now a card-style sheet with real playlist covers and inline playlist creation.",
-    "Listen Together shows host and friend names and avatars from YouTube Music or the local profile.",
-    "YouTube Music playlist imports now accept browse links, mixes and bare IDs as well as standard playlist links.",
-    "Pure black now applies when dynamic color is enabled.",
-    "Fixed the automatic update popup so a published release is detected on launch again, without opening Settings → Check for updates."
-    
+  "version": "3.7.2",
+  "versionCode": 81,
+  "url": "https://github.com/popeye0013/Meoify/releases/tag/v3.7.2",
+  "apkUrl": "https://github.com/popeye0013/Meoify/releases/download/v3.7.2/Meoify-3.7.2.apk",
+  "notes": [
+    "Redesigned navigation: Updated the navigation bar and mini player with a refreshed look, with transparent navigation enabled by default.",
+    "New Appearance settings: Added Dynamic player colors, blur controls, and navigation bar transparency settings.",
+    "Home-screen music widget: Added a music widget with artwork, track info, and previous/play-pause/next controls, including a widget picker preview."
   ]
 }
