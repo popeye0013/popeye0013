@@ -1,11 +1,13 @@
 {
   "version": "3.7.2",
-  "versionCode": 81,
-  "url": "https://github.com/popeye0013/Meoify/releases/tag/v3.7.2",
-  "apkUrl": "https://github.com/popeye0013/Meoify/releases/download/v3.7.2/Meoify-3.7.2.apk",
-  "notes": [
+  "release_url": "https://github.com/popeye0013/Meoify/releases/tag/v3.7.2",
+  "apk_url": "https://github.com/popeye0013/Meoify/releases/download/v3.7.1/Meoify-3.7.2.apk",
+  "published": "2026-11-30",
+  "sha256": "1013b36314053a2fb5f2c0f0379ab3fa890081e4c138861177fc7590c654d4f4",
+  "changelog": [
     "Redesigned navigation: Updated the navigation bar and mini player with a refreshed look, with transparent navigation enabled by default.",
     "New Appearance settings: Added Dynamic player colors, blur controls, and navigation bar transparency settings.",
-    "Home-screen music widget: Added a music widget with artwork, track info, and previous/play-pause/next controls, including a widget picker preview."
+    "Home-screen music widget: Added a music widget with artwork, track info, and previous/play-pause/next controls."
+    
   ]
 }
