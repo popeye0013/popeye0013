@@ -1,13 +1,25 @@
 {
-  "version": "3.7.3",
-  "release_url": "https://github.com/popeye0013/Meoify/releases/tag/v3.7.3",
-  "apk_url": "https://github.com/popeye0013/Meoify/releases/download/v3.7.3/Meoify-3.7.3.apk",
-  "published": "2026-12-01",
-  "sha256": "f6c8ea8eaf3f080543dde1d04769d58f388e7a4f20cbc7f2661278795ee2cecd",
+  "version": "3.7.4",
+  "release_url": "https://github.com/popeye0013/Meoify/releases/tag/v3.7.4",
+  "apk_url": "https://github.com/popeye0013/Meoify/releases/download/v3.7.4/Meoify-3.7.4.apk",
+  "published": "2026-12-03",
+  "sha256": "4d3567666aea449dc9f7410464931bf7d683780764df32cc3e4276332a134e41",
   "changelog": [
-    "Tap to play, tap again for Now Playing: Tapping a song now starts playback without opening the Now Playing screen. Tapping the currently playing song opens Now Playing.",
-    "Missing artwork fallback: Songs without artwork now show the Meoify icon in red instead of an empty placeholder.",
-    "Now Playing bars visibility: Fixed the Now Playing animation bars being hard to see on artwork in light mode."
-    
+    "Music / Video switch: Switch between Music and Video without losing your place.",
+    "Audio engine: Improved sound processing with better bass, clarity, and loudness.",
+    "Equalizer screen: New presets, AI auto-tune, and 10 or 31-band EQ.",
+    "Spatial and room effects: Surround, vocal clarity, and room acoustics controls.",
+    "Volume leveling: Keeps loudness consistent and prevents clipping.",
+    "Less buffering: A 128 MB stream cache reduces playback stalls.",
+    "Instagram Story sharing: Share tracks and listening stats as vertical cards.",
+    "Listen Together reactions and chat: Send emojis and chat with everyone in the room.",
+    "Host playback lock: Only the host can control playback when enabled.",
+    "Better Listen Together sync: Keeps devices in step with less drift.",
+    "Preferences menu: A new Home menu with Listen Together, Equalizer, Offline mode, and Settings.",
+    "Offline mode: Blocks streaming and limits Library to Downloads.",
+    "Stats upgrades: Adds a listening rhythm chart and recent activity.",
+    "Smoother transitions: Sub-pages slide and fade in without layout jumps.",
+    "Four new widgets: Pixel, Expressive, Compact Dark, and Responsive Grid styles.",
+    "Widget polish: Notification badges, live previews, and a red placeholder for missing artwork."
   ]
 }
