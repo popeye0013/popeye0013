@@ -5,7 +5,6 @@
   "published": "2026-12-03",
   "sha256": "4d3567666aea449dc9f7410464931bf7d683780764df32cc3e4276332a134e41",
   "changelog": [
-    "Music / Video switch: Switch between Music and Video without losing your place.",
     "Audio engine: Improved sound processing with better bass, clarity, and loudness.",
     "Equalizer screen: New presets, AI auto-tune, and 10 or 31-band EQ.",
     "Spatial and room effects: Surround, vocal clarity, and room acoustics controls.",
@@ -19,7 +18,6 @@
     "Offline mode: Blocks streaming and limits Library to Downloads.",
     "Stats upgrades: Adds a listening rhythm chart and recent activity.",
     "Smoother transitions: Sub-pages slide and fade in without layout jumps.",
-    "Four new widgets: Pixel, Expressive, Compact Dark, and Responsive Grid styles.",
-    "Widget polish: Notification badges, live previews, and a red placeholder for missing artwork."
+    "Four new widgets: Pixel, Expressive, Compact Dark, and Responsive Grid styles."
   ]
 }
