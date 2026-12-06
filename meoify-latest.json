@@ -13,6 +13,6 @@
         "Library upgrades: Added long-press playlist multi-select and delete, downloaded playlist badges, TrackCard styling in Songs, and original album artwork in Albums.",
         "Search Explore & history: Added YouTube Music-style Browse cards (New releases, Charts, Moods & genres, Podcasts) and focus-only recent searches with individual remove buttons.",
         "Stats & Equalizer: Shows total days in Time listened after 24 hours, aligns Stats card backgrounds with playlists, and fixes the Parametric Equalizer dB readout.",
-        "UI polish: Unified pill filter chips across Home, Stats, Library, and Search, fixed the playlist status bar gradient seam, and refined Home and Stats subheading sizes.",
+        "UI polish: Unified pill filter chips across Home, Stats, Library, and Search, fixed the playlist status bar gradient seam, and refined Home and Stats subheading sizes."
   ]
 }
