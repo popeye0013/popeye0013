@@ -3,7 +3,7 @@
   "release_url": "https://github.com/popeye0013/Meoify/releases/tag/v3.7.6",
   "apk_url": "https://github.com/popeye0013/Meoify/releases/download/v3.7.6/Meoify-3.7.6.apk",
   "published": "2026-12-08",
-  "sha256": "fb9ff97023ff1a77b64665e5731dbc46854e89c51b2f38fa587504702a1de0e8",
+  "sha256": "30a5509767bcb9d5eb11d7c8cf22e00a57052e614ba498944a17b3a2e0ec0526",
   "changelog": [
        "Full playlist imports & cover artwork: Updated Spotify, YouTube Music, Apple Music, Deezer, Tidal, Amazon Music, and File/Text (CSV, TSV, M3U, M3U8, JSON) importers to load all tracks beyond 100 songs, import original playlist cover photos, and show an accurate redesigned Analyze preview card in Library.",
         "Offline Home modal: Added a Material 3 Expressive offline popup over the preloaded Home screen featuring an animated cable-chewing cat illustration, Play Offline Songs, and Retry Connection.",
