@@ -1,18 +1,16 @@
 {
-  "version": "3.7.4",
-  "release_url": "https://github.com/popeye0013/Meoify/releases/tag/v3.7.5",
-  "apk_url": "https://github.com/popeye0013/Meoify/releases/download/v3.7.5/Meoify-3.7.5.apk",
-  "published": "2026-12-06",
+  "version": "3.7.6",
+  "release_url": "https://github.com/popeye0013/Meoify/releases/tag/v3.7.6",
+  "apk_url": "https://github.com/popeye0013/Meoify/releases/download/v3.7.6/Meoify-3.7.6.apk",
+  "published": "2026-12-08",
   "sha256": "fb9ff97023ff1a77b64665e5731dbc46854e89c51b2f38fa587504702a1de0e8",
   "changelog": [
-        "MeoJam (BETA): Renamed Listen Together to MeoJam with a floating chat bubble, auto-scrolling chat, MeoJam settings dialog, animated sync button, and host Accept/Reject/Ignore join approvals.",
-        "Material 3 Expressive loaders: Replaced standard spinners and pull-to-refresh indicators with Material 3 Expressive loading indicators.",
-        "Full playlist import & analysis: Fixed large playlist imports on YouTube Music and added a pre-import Analyze view with visibility, track count, and total play time.",
-        "Instant next-song artwork: Preloads adjacent queue artwork and keeps cached thumbnail placeholders visible when skipping tracks.",
-        "Preferences sheet & dynamic menus: Redesigned Preferences as a bottom sheet, added descriptions to playlist 3-dot actions, and added dynamic color icon badges to Now Playing and Settings.",
-        "Library upgrades: Added long-press playlist multi-select and delete, downloaded playlist badges, TrackCard styling in Songs, and original album artwork in Albums.",
-        "Search Explore & history: Added YouTube Music-style Browse cards (New releases, Charts, Moods & genres, Podcasts) and focus-only recent searches with individual remove buttons.",
-        "Stats & Equalizer: Shows total days in Time listened after 24 hours, aligns Stats card backgrounds with playlists, and fixes the Parametric Equalizer dB readout.",
-        "UI polish: Unified pill filter chips across Home, Stats, Library, and Search, fixed the playlist status bar gradient seam, and refined Home and Stats subheading sizes."
+       "Full playlist imports & cover artwork: Updated Spotify, YouTube Music, Apple Music, Deezer, Tidal, Amazon Music, and File/Text (CSV, TSV, M3U, M3U8, JSON) importers to load all tracks beyond 100 songs, import original playlist cover photos, and show an accurate redesigned Analyze preview card in Library.",
+        "Offline Home modal: Added a Material 3 Expressive offline popup over the preloaded Home screen featuring an animated cable-chewing cat illustration, Play Offline Songs, and Retry Connection.",
+        "Download queue fix: Fixed queued downloads getting stuck on \"Queued\" so transfers start immediately and resume automatically across restarts.",
+        "Now Playing polish: Added horizontal swipe-to-skip/previous on the album cover and refined the Now Playing lyrics preview so full lyric lines remain visible.",
+        "Dynamic 3-dot menus & playlist sync: Switched Now Playing and track 3-dot menus to pure Material 3 dynamic colors, added concise descriptions to playlist song menu actions, and made YouTube Music playlist song removals refresh silently without manual reloading.",
+        "Stats & Home improvements: Persisted the selected Listening Stats time period across restarts, added card backgrounds to Top artists 2–5, removed \"Listen again\" from Home while surfacing \"Made for you\" and \"Quick picks\" after \"Recently played\", and limited Recent updates to the last 5 releases.",
+        "Android 18 support: Updated targetSdk to 38 for Android 18 compatibility."
   ]
 }
