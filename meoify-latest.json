@@ -1,16 +1,13 @@
 {
-  "version": "3.7.7",
-  "release_url": "https://github.com/popeye0013/Meoify/releases/tag/v3.7.7",
-  "apk_url": "https://github.com/popeye0013/Meoify/releases/download/v3.7.7/Meoify-3.7.7.apk",
+  "version": "3.7.8",
+  "release_url": "https://github.com/popeye0013/Meoify/releases/tag/v3.7.8",
+  "apk_url": "https://github.com/popeye0013/Meoify/releases/download/v3.7.8/Meoify-3.7.8.apk",
   "published": "2026-12-13",
-  "sha256": "9664dd2ac956f6e074aa0e54062d4df9e9052735453dbff6aa3f1fa1d767a66d",
+  "sha256": "14904b1a9dc42b963008f52b267540d05c8611d2708cd43b78e4eae3907773b3",
   "changelog": [
-       "Connected Button Group UI: Redesigned card, pill, and action groups across Home, Search, Library (playlists, Create menu, Import playlist, Smart mixes), Playlist actions, Track & Now Playing 3-dot menus, Queue, MeoJam (host/join & settings), Settings, Equalizer presets, Share sheets, and Listening Stats (highlights, Top artists 2–5, Top tracks 2–8, and Stats options).",
-        "YouTube Music-style Browse detail pages: Home mood chips (Pop, Chill, Workout, Focus, Party, Energize, Romance) and Search Browse cards/genres (New releases, Charts, Moods & genres, Podcasts) now open dedicated detail pages instead of text searches.",
-        "Home screen upgrades: Removed \"See all\" from Home titles, fixed Your favourite artists resolution from your listening history, deduplicated songs and playlists across shelves, and added new YouTube Music-style shelves (Charts & top playlists, Forgotten favourites, Chill & unwind, Energize, Focus & study, Party & dance, Recommended albums).",
-        "Playlist improvements: Removed the bullet-separated metadata row under playlist titles, added Views to the playlist metadata pills, updated the playlist 3-dot menu subtitle to reflect live track count/duration/views/privacy, fixed playlist privacy & comment policy updates, and added a Change cover photo picker that syncs across local and YouTube Music playlists.",
-        "Stats & Now Playing polish: Added a #1 TOP TRACK spotlight card matching #1 TOP ARTIST, and cleaned up the Now Playing 3-dot menu by removing icon card backgrounds and the divider line.",
-        "Swipe haptics & UPI fix: Added haptic feedback to mini player swipe-up, Now Playing swipe-to-dismiss/skip, and tab pager swipes; fixed Google Pay UPI donations by using standard P2P intent parameters.",
-        "120Hz & faster startup: Applied the highest supported display refresh rate immediately on launch and resume, pre-warmed the Home feed during startup, and persisted Coil's artwork disk cache across launches."
+       "Connected Button Group UI expansion: Extended connected Button Group shapes to Downloads, Download Queue (action buttons and queued items), Library Songs, Library Albums grid, Smart Mixes (Moods and Artists from your liked songs pills), Stats options time period and sort pills, and Edit playlist Privacy & Comments pills with improved modal sheet contrast.",
+        "Downloads UI polish: Added circular (CircleShape) backgrounds to the download, download queue, and delete icons across the Downloads and Download Queue screens.",
+        "Track 3-dot menu typography: Updated track 3-dot menu item titles to bold (SemiBold) to match the playlist 3-dot menu.",
+        "Playlist privacy & cover sync: Fixed playlist privacy (Private, Public, Unlisted) parsing and pill updates when switching visibility, and implemented YouTube Music custom playlist cover upload (playlist_custom_thumbnail + ACTION_SET_CUSTOM_THUMBNAIL) so uploaded cover photos sync to YouTube Music."
   ]
 }
