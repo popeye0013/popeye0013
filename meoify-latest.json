@@ -1,13 +1,13 @@
 {
-  "version": "3.7.8",
-  "release_url": "https://github.com/popeye0013/Meoify/releases/tag/v3.7.8",
-  "apk_url": "https://github.com/popeye0013/Meoify/releases/download/v3.7.8/Meoify-3.7.8.apk",
-  "published": "2026-12-13",
-  "sha256": "14904b1a9dc42b963008f52b267540d05c8611d2708cd43b78e4eae3907773b3",
+  "version": "3.7.9",
+  "release_url": "https://github.com/popeye0013/Meoify/releases/tag/v3.7.9",
+  "apk_url": "https://github.com/popeye0013/Meoify/releases/download/v3.7.9/Meoify-3.7.9.apk",
+  "published": "2026-12-14",
+  "sha256": "4bbe76b42f52f21ebf905cc02d59fe192c63a6c8415c79e36ac50d2d97aa8ce8",
   "changelog": [
-       "Connected Button Group UI expansion: Extended connected Button Group shapes to Downloads, Download Queue (action buttons and queued items), Library Songs, Library Albums grid, Smart Mixes (Moods and Artists from your liked songs pills), Stats options time period and sort pills, and Edit playlist Privacy & Comments pills with improved modal sheet contrast.",
-        "Downloads UI polish: Added circular (CircleShape) backgrounds to the download, download queue, and delete icons across the Downloads and Download Queue screens.",
-        "Track 3-dot menu typography: Updated track 3-dot menu item titles to bold (SemiBold) to match the playlist 3-dot menu.",
-        "Playlist privacy & cover sync: Fixed playlist privacy (Private, Public, Unlisted) parsing and pill updates when switching visibility, and implemented YouTube Music custom playlist cover upload (playlist_custom_thumbnail + ACTION_SET_CUSTOM_THUMBNAIL) so uploaded cover photos sync to YouTube Music."
+       "GitHub Gist stats backup: Back up and restore your listening statistics privately using GitHub Gist in Stats options, with your connected @username displayed and automatic play merging across devices.",
+        "Scheduled 9:00 AM auto backups: Added Never, Daily, Weekly, and Monthly backup schedules around 9:00 AM for both GitHub Gist stats and local backups saved to Downloads/Meoify, plus detailed notifications when backups or restores finish.",
+        "Redesigned Settings & sheets: Updated Appearance, Playback, Offline, Library, Backup & restore, About (with a new Behind the Code developer section), Liquid glass (BETA), and Theme Preset with connected card groups.",
+        "Stats & Home fixes: Added connected card groups to Top albums and Recent listening activity, simplified Stats options, and fixed Trending now so it always appears on Home even when connected to YouTube Music."
   ]
 }
