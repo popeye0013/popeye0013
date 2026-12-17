@@ -1,14 +1,13 @@
 {
-  "version": "3.7.10",
-  "release_url": "https://github.com/popeye0013/Meoify/releases/tag/v3.7.10",
-  "apk_url": "https://github.com/popeye0013/Meoify/releases/download/v3.7.10/Meoify-3.7.10.apk",
-  "published": "2026-12-17",
-  "sha256": "3171b8d2e8d46f54e3297111f107b365c224d9b231db98dff44e67cbbc87e57e",
+  "version": "3.7.11",
+  "release_url": "https://github.com/popeye0013/Meoify/releases/tag/v3.7.11",
+  "apk_url": "https://github.com/popeye0013/Meoify/releases/download/v3.7.11/Meoify-3.7.11.apk",
+  "published": "2026-12-18",
+  "sha256": "f0473d8c23606ab31ed90a3b865e2be10fc5cd80bcf326b526347bf349e6934c",
   "changelog": [
-       "Reliable offline downloads: Fixed songs getting stuck as Queued, added automatic fallback across alternate audio streams to prevent HTTP 403 download errors, kept active downloads alive in the background, restored the status bar icon while downloading, and added notification tunes when downloads start and finish.",
-        "Playlist sorting & instant updates: Added a Sort option next to Tracks in playlists, fixed removed songs reappearing after going back and reopening a playlist, and updated playlist song counts in Library to match their real track counts.",
-        "Liked Music sync: Synced your Liked Music auto-playlist directly with YouTube Music when signed in and showed the local Liked Songs entry only for Local profiles.",
-        "UI & contrast polish: Unified filter chips and card backgrounds with the search bar, elevated the floating bottom navigation bar with a subtle border and shadow, updated Sort playlists by, Audio quality, Video quality, and Offline options sheets with connected card groups, and fixed Generate smart mixes pill contrast and sub-pill clearing.",
-        "Faster startup & longer notices: Sped up app launch by deferring heavy initialization off the main thread."
+       "Redesigned Profile & Preferences: Updated the Profile bottom sheet with connected metrics, Edit profile, Refresh, and Sign in / Sign out actions, removed the hardcoded @xkxexe handle on Local profiles, and added cleaner descriptions for MeoJam (Beta), Spatial & EQ (Dolby-inspired DSP Engine), Offline mode, and Settings.",
+        "Organized Settings list: Divided Appearance, Playback, Downloads, Data & sync, Library, and Backup & restore with clear sub-section titles, renamed Offline to Downloads and Sync to Data & sync, and renamed backup Frequency to Schedule (Daily, Weekly, Monthly).",
+        "About & Support updates: Moved UPI Support (popeye0013@nyes) into About, added a Buy me a chai link under Behind the Code, and updated the GitHub and Telegram icons to follow dynamic theme colors.",
+        "MeoJam (Beta) UI polish: Added connected button groups to the MeoJam header, room code actions, quick replies, and Host card."
   ]
 }
