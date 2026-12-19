@@ -1,13 +1,13 @@
 {
-  "version": "3.7.11",
-  "release_url": "https://github.com/popeye0013/Meoify/releases/tag/v3.7.11",
-  "apk_url": "https://github.com/popeye0013/Meoify/releases/download/v3.7.11/Meoify-3.7.11.apk",
-  "published": "2026-12-18",
-  "sha256": "f0473d8c23606ab31ed90a3b865e2be10fc5cd80bcf326b526347bf349e6934c",
+  "version": "3.7.12",
+  "release_url": "https://github.com/popeye0013/Meoify/releases/tag/v3.7.12",
+  "apk_url": "https://github.com/popeye0013/Meoify/releases/download/v3.7.12/Meoify-3.7.12.apk",
+  "published": "2026-12-20",
+  "sha256": "700a8c50d1e8269bb623b74f0eebf6d0bbbd70a03b95d4306197f20173bf2b48",
   "changelog": [
-       "Redesigned Profile & Preferences: Updated the Profile bottom sheet with connected metrics, Edit profile, Refresh, and Sign in / Sign out actions, removed the hardcoded @xkxexe handle on Local profiles, and added cleaner descriptions for MeoJam (Beta), Spatial & EQ (Dolby-inspired DSP Engine), Offline mode, and Settings.",
-        "Organized Settings list: Divided Appearance, Playback, Downloads, Data & sync, Library, and Backup & restore with clear sub-section titles, renamed Offline to Downloads and Sync to Data & sync, and renamed backup Frequency to Schedule (Daily, Weekly, Monthly).",
-        "About & Support updates: Moved UPI Support (popeye0013@nyes) into About, added a Buy me a chai link under Behind the Code, and updated the GitHub and Telegram icons to follow dynamic theme colors.",
-        "MeoJam (Beta) UI polish: Added connected button groups to the MeoJam header, room code actions, quick replies, and Host card."
+       "Library upgrades: Added Artists, Podcasts, and Device files pills; fixed the Albums pill to show your saved YouTube Music albums; enabled Sort, Refresh, and List/Grid controls across all pills; and updated subtitles to show Playlist / Mix • Username • N tracks and Auto playlist under Liked Music.",
+        "Downloads & offline controls: Added Audio quality (Low, Medium, High), Recently played songs (auto-downloads up to 200 recent tracks), Download over Wi-Fi only, and Show device files options under Downloads settings.",
+        "Playback & Now Playing improvements: Added Dynamic queue, External playback, and Connected devices toggles; made Shuffle and Repeat survive app restarts; added smooth artwork swipes for next/previous tracks; fixed Play next in the Now Playing 3-dot menu; kept the artwork steady while lyrics update; and pinned the media notification & lock screen controls while music is playing.",
+        "Settings, Home & backups: Added a Settings layout bottom sheet (List / Page), added Podcasts and Relax pills to Home, updated auto-backups to run once per selected period when opening the app, and added a smooth scale-and-fade transition when opening and closing playlists."
   ]
 }
