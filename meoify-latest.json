@@ -1,13 +1,14 @@
 {
-  "version": "3.7.12",
-  "release_url": "https://github.com/popeye0013/Meoify/releases/tag/v3.7.12",
-  "apk_url": "https://github.com/popeye0013/Meoify/releases/download/v3.7.12/Meoify-3.7.12.apk",
-  "published": "2026-12-20",
-  "sha256": "700a8c50d1e8269bb623b74f0eebf6d0bbbd70a03b95d4306197f20173bf2b48",
+  "version": "3.8.0",
+  "release_url": "https://github.com/popeye0013/Meoify/releases/tag/v3.8.0",
+  "apk_url": "https://github.com/popeye0013/Meoify/releases/download/v3.8.0/Meoify-3.8.0.apk",
+  "published": "2026-12-24",
+  "sha256": "ec8ba59c07043c35a72b24a231c1021e766fac77b2d434496704871b5c31bb7d",
   "changelog": [
-       "Library upgrades: Added Artists, Podcasts, and Device files pills; fixed the Albums pill to show your saved YouTube Music albums; enabled Sort, Refresh, and List/Grid controls across all pills; and updated subtitles to show Playlist / Mix • Username • N tracks and Auto playlist under Liked Music.",
-        "Downloads & offline controls: Added Audio quality (Low, Medium, High), Recently played songs (auto-downloads up to 200 recent tracks), Download over Wi-Fi only, and Show device files options under Downloads settings.",
-        "Playback & Now Playing improvements: Added Dynamic queue, External playback, and Connected devices toggles; made Shuffle and Repeat survive app restarts; added smooth artwork swipes for next/previous tracks; fixed Play next in the Now Playing 3-dot menu; kept the artwork steady while lyrics update; and pinned the media notification & lock screen controls while music is playing.",
-        "Settings, Home & backups: Added a Settings layout bottom sheet (List / Page), added Podcasts and Relax pills to Home, updated auto-backups to run once per selected period when opening the app, and added a smooth scale-and-fade transition when opening and closing playlists."
+       "Search upgrades: Added All as the default search pill to show Tracks, Albums, Artists, Playlists, and Profiles together; added Community playlists, Featured playlists, and Profiles pills; replaced Podcasts with Community under Browse; and matched the scrollable search pill design to the Home screen.",
+        "Library & Home improvements: Added All as the default Library pill showing your sorted Playlists and Albums together, renamed Songs to Tracks in Search and Library, and updated Home's Pop pill to open a page of Pop playlists.",
+        "Playlist saving & sync fixes: Added a Bookmark save icon on external playlists, renamed Save to playlist to Add to playlist in the 3-dot menu, fixed saving playlists so all songs are added to your YouTube Music library, fixed missing songs in signed-in YouTube Music playlists, and synced the playlist Shuffle button with Now Playing's shuffle toggle.",
+        "Settings & theme defaults: Made Page the default Settings layout with your Profile card at the top, removed duplicate section headers inside Settings sub-pages, renamed Downloads to Download & Offline and Data & sync to Data & Sync, set System as the default app theme, and added a Pin media player toggle in Playback to keep media controls pinned in notifications.",
+        "Playback, imports & navigation: Kept Dynamic queue playing continuously without duplicates, added background playlist import progress with notifications, fixed playback compatibility on older Bluetooth speakers, and removed cross-fade animations across screen transitions, the mini player title, and the player/lyrics toggle."
   ]
 }
