@@ -16,47 +16,6 @@
   </a>
 </p>
 
-## Styling
-
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css&theme=dark&perline=10" alt="My skills" />
-  </a>
-</p>
-
-## Databases & Data
-
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=firebase,mongodb&theme=dark&perline=10" alt="My skills" />
-  </a>
-</p>
-
-## DevOps & Cloud
-
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=netlify,cloudflare,github,vercel&theme=dark&perline=10" alt="My skills" />
-  </a>
-</p>
-
-## Platforms
-
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=androidstudio,vscodium&theme=dark&perline=10" alt="My skills" />
-  </a>
-</p>
-
-## OS
-
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ubuntu,windows&theme=dark&perline=10" alt="My skills" />
-  </a>
-</p>
-
-
 ## Featured Project
 
 **Meoify** — Purr-fectly tuned: Spotify’s flow, YouTube’s catalog, and Material 3 design.
